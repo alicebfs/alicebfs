@@ -1,11 +1,14 @@
-OLá! Meu nome é Alice
-==============================================================================================================================
+<h1 align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Righteous&duration=6000&pause=1000&color=F3A7FF&center=true&vCenter=true&width=500&height=70&lines=Ol%C3%A1!+Me+chamo+Alice+%3A%29" alt="Typing SVG" /></a>
+</h1>
 
 ⤿  Estudante de Ciência da Computação.                                                            
 ⤿ Pronomes: Ela/Dela
  ### Skills
 <p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a>
+<a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,vscode,python" </img>
+  </a>
 </p>
 
 ### Socials
