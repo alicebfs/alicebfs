@@ -2,8 +2,9 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Righteous&duration=6000&pause=1000&color=F3A7FF&center=true&vCenter=true&width=500&height=70&lines=Ol%C3%A1!+Me+chamo+Alice+%3A%29" alt="Typing SVG" /></a>
 </h1>
 
-⤿  Estudante de Ciência da Computação.                                                            
-⤿ Pronomes: Ela/Dela
+- 🎓 Estudante de **Ciência da Computação** e Técnica em **Redes de Computadores**.
+- 💜 Pronomes: **Ela/Dela**.
+  
  ### Skills
 <p align="left">
 <a href="https://skillicons.dev">
